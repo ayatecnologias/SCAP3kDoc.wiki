@@ -1,0 +1,1 @@
+Esta Wiki provee información referente a las versiones del aplicativo SCAP3k usado para el Control de tiempo y asistencia de personal en muchas empresas a través de la empresa ADDSYS Tecnologias Informaticas SAS
