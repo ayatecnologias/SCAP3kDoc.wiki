@@ -1,5 +1,3 @@
-En esta versión se describen los siguientes cambios:
-
 ![image](https://user-images.githubusercontent.com/50025240/187403892-b8433105-7a55-44c9-93c2-98c58a39bcf0.png)
 
 ### En esta compilación del SCAP3k se agregan los siguientes cambios.
