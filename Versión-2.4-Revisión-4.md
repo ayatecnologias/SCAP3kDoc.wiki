@@ -3,9 +3,9 @@ Esta versión provee cambios significativos en el aplicativo, simplificando proc
 ## Fecha Compilación: 2022.08.29
 ![image](https://user-images.githubusercontent.com/50025240/187403892-b8433105-7a55-44c9-93c2-98c58a39bcf0.png)
 
-en esta compilación del SCAP3k se agregan los siguientes cambios.
+#En esta compilación del SCAP3k se agregan los siguientes cambios.
 
-* se agregan las columnas idsegundamarcación o ID reloj2 y exportarnomina o exporta en el reporte de exportación a excel de empleados y en el visor de reporte consolidado de empleados
+* se agregan las columnas idsegundamarcación o ID reloj2 y exportarnomina o exportar en el reporte de exportación a excel de empleados y en el visor de reporte consolidado de empleados
 ![image](https://user-images.githubusercontent.com/50025240/187404510-cb8c3f1b-d34e-4b84-a3d4-6c2a4a6ddcd2.png)
 
 ![image](https://user-images.githubusercontent.com/50025240/187404722-89fc9f1f-0cb1-49fb-a1c6-1088a2e36f57.png)
@@ -21,13 +21,21 @@ adicional se debe tener en cuenta la variable "JornadaPorDefecto" para determina
 
 ![image](https://user-images.githubusercontent.com/50025240/187406255-185e7ee0-4ef4-4a46-a941-1f9ae982e90f.png)
 
-configuración de turno partido como combinado
+para el caso de los turnos partidos o fraccionados es necesario marcar en la configuración del turno partido que el mismo se debe comportar como combinado, para que se activo
+
 ![image](https://user-images.githubusercontent.com/50025240/187406523-273bea79-2124-4c6d-94d5-a8babe0cb40d.png)
 
 ![image](https://user-images.githubusercontent.com/50025240/187406671-21cb3644-282c-4218-a981-466ed0e26408.png)
 
+#Ejemplo de liquidación de turnos combinados para cliente abastecemos de occidente
+* Configuración de politica
+![image](https://user-images.githubusercontent.com/50025240/187407314-f7dc149e-7ea6-4a38-8096-ac70d2604d69.png)
 
-para el caso de los turnos partidos o fraccionados es necesario marcar en la configuración del turno partido que el mismo se debe comportar como combinado, para que se activo
+![image](https://user-images.githubusercontent.com/50025240/187407352-dc27d8a7-d7a8-46cf-b430-b1973dfaad24.png)
+
+![image](https://user-images.githubusercontent.com/50025240/187407506-8da75e0d-846b-4ee5-8c08-a555f8fd2e3c.png)
+
+
 
 
 
