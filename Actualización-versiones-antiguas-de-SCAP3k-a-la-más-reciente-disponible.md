@@ -7,4 +7,9 @@ La presente Wiki describe una serie de pasos sugeridos para realizar la actualiz
 4.2. <b>si el paso anterior finaliza de forma correcta es necesario realizar un nuevo respaldo de la base de datos y se debe guardar con un nombre que indique la base quedo con los parches de la base de datos aplicados</b><br/> 
 4.3. <b>Des-instalación de la versión antigua de PostgreSQL y todos sus componentes del servidor, se recomienda reiniciar el servidor una vez completado el proceso</b><br/>
 4.4. <b>Instalación de la nueva versión PostgreSQL 10.X y sus componentes, link versión: https://drive.google.com/drive/u/2/folders/1nz0WYp_eFEMhAB4yxoB6f1a3K45pY18t</b><br/>
+4.5. <b>Una vez completada la instalación de la nueva versión de PostgreSQL se deben modificar tres parámetros en el archivo postgresql.conf, el primero es "shared_buffers", se recomienda colocar un 1/4 de la memoria fisica disponible
+![image](https://user-images.githubusercontent.com/50025240/192183471-5012904b-b9de-4513-9642-25972cbbc839.png)
+el segundo parametro es el "work_mem" y el tercero es "maintenance_work_mem", estos parametros no pueden superar el valor de 1533MB
+![image](https://user-images.githubusercontent.com/50025240/192183689-0628e59f-5170-43bc-b1bb-fca6b97e2a37.png)
+</b><br/>
  
