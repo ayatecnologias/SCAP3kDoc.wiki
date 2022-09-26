@@ -17,4 +17,5 @@ el archivo antes mencionado se encuentra en la ruta: C:\Program Files\PostgreSQL
 ![image](https://user-images.githubusercontent.com/50025240/192184208-430045a7-24b6-4cbd-8cc6-f65f458c00df.png)<br/>
 este archivo se encuentra ubicado en la ruta: C:\Program Files\PostgreSQL\10\data
 </b><br/>
+4.3. <b>Habilitar regla en el corta fuegos de Windows para permitir flujo de conexiones desde y hacia el puerto 5432 de PostgreSQL con el cliente del SCAP3k (en caso que no se deje una carpeta compartida en el servidor) Link Articulo de como hacer la habilitación: https://learn.microsoft.com/es-es/windows/security/threat-protection/windows-firewall/create-an-inbound-port-rule</b><br/>
  
