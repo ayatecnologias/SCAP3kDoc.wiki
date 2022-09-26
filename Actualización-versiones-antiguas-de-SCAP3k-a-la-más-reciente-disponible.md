@@ -18,4 +18,7 @@ el archivo antes mencionado se encuentra en la ruta: C:\Program Files\PostgreSQL
 este archivo se encuentra ubicado en la ruta: C:\Program Files\PostgreSQL\10\data
 </b><br/>
 4.3. <b>Habilitar regla en el corta fuegos de Windows para permitir flujo de conexiones desde y hacia el puerto 5432 de PostgreSQL con el cliente del SCAP3k (en caso que no se deje una carpeta compartida en el servidor) Link Articulo de como hacer la habilitación: https://learn.microsoft.com/es-es/windows/security/threat-protection/windows-firewall/create-an-inbound-port-rule</b><br/>
- 
+5. <b>Actualización versión java en servidor y clientes donde se ejecutará el SCAP3k, Link versión sugerida: https://drive.google.com/drive/u/2/folders/1KVNQVVjGWU3qxxBdVFzjQKmPKG7NrkTK</b><br/>
+6. <b>Instalación de componentes adicionales del SCAP3k, ejemplo: conector Pull HandPunch/ZKTeco, Liquidación Automática, Reporteador Automático</b><br/>
+7. <b>Creación de tarea de respaldo de base de datos en programador de tareas de Windows</b><br/>
+8. <b>Pruebas funcionales del aplicativo</b><br/>
