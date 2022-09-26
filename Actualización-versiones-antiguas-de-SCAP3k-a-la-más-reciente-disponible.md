@@ -10,6 +10,11 @@ La presente Wiki describe una serie de pasos sugeridos para realizar la actualiz
 4.5. <b>Una vez completada la instalación de la nueva versión de PostgreSQL se deben modificar tres parámetros en el archivo postgresql.conf, el primero es "shared_buffers", se recomienda colocar un 1/4 de la memoria fisica disponible
 ![image](https://user-images.githubusercontent.com/50025240/192183471-5012904b-b9de-4513-9642-25972cbbc839.png)<br/>
 el segundo parametro es el "work_mem" y el tercero es "maintenance_work_mem", estos parametros no pueden superar el valor de 1533MB
-![image](https://user-images.githubusercontent.com/50025240/192183689-0628e59f-5170-43bc-b1bb-fca6b97e2a37.png)
+![image](https://user-images.githubusercontent.com/50025240/192183689-0628e59f-5170-43bc-b1bb-fca6b97e2a37.png)<br/>
+el archivo antes mencionado se encuentra en la ruta: C:\Program Files\PostgreSQL\10\data
+</b><br/>
+4.6. <b>Habilitar conexiones remotas a PostgreSQL en una ambiente de red local, para ello es necesario modificar el archivo "pg_hba.conf" en la sección IPv4
+![image](https://user-images.githubusercontent.com/50025240/192184208-430045a7-24b6-4cbd-8cc6-f65f458c00df.png)<br/>
+este archivo se encuentra ubicado en la ruta: C:\Program Files\PostgreSQL\10\data
 </b><br/>
  
