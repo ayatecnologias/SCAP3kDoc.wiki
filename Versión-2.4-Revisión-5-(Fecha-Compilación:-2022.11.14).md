@@ -4,7 +4,7 @@
 
 * Mejora en la descripción de las interfaces de nómina:
 
-se genera script de base de datos para realizar la actualizacion de las interfaces de nomina de acuerdo con las estructuras indicadas por Mauricio en adjunto.
+se genera script de base de datos para realizar la actualizacion de las interfaces de nomina de acuerdo con las estructuras indicadas por Mauricio en archivo de excel recibido.
 
 ![image](https://user-images.githubusercontent.com/50025240/201908239-3b43958d-16b1-48b5-b96f-0e3841f14cfb.png)
 
