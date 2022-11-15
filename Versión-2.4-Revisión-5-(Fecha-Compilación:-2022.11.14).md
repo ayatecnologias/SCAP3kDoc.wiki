@@ -25,3 +25,19 @@ se puede generar el reporte en el visor o exportar a excel
 
 ![image](https://user-images.githubusercontent.com/50025240/201908969-fff3221b-282c-4165-99d9-668a485737a8.png)
 
+* Mejora de Version SCAP3k Programacion Semanal por GPH - Lady Marcel
+
+![image](https://user-images.githubusercontent.com/50025240/201909358-e4a6f02b-abbd-49e3-9e2c-5a9447e1018e.png)
+
+se agrega nuevo botón en pantalla de programación de horarios, el cual invoca nueva pantalla para asignación masiva de turnos de acuerdo al grupo de horarios seleccionado en la pantalla principal
+
+![image](https://user-images.githubusercontent.com/50025240/201909407-05a290df-2307-4538-af10-48d0b82d2a34.png)
+
+esta nueva pantalla permite asignar turnos masivamente a todos los empleados del GPH en el rango de fecha de 7 dias, basado en la fecha inicial seleccionada.
+
+![image](https://user-images.githubusercontent.com/50025240/201909449-33fde19b-9b0e-4ed9-a503-844d2e988918.png)
+
+![image](https://user-images.githubusercontent.com/50025240/201909481-9679e1cd-6637-4fda-a464-860ec6078ee4.png)
+
+posterior a esto es necesario dar en el boton guardar para salvar los cambios.
+
