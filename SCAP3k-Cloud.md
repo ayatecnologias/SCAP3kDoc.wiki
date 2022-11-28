@@ -1,5 +1,5 @@
 # Descripción
 
-la presente Wiki tiene como objetivo mostrar las generalidades del aplicativo SCAP3k Cloud
+la presente Wiki tiene como objetivo mostrar las generalidades del aplicativo SCAP3k Cloud mediante una serie de videos de los cuales se comparte link a continuación
 
 [Despliegue SCAP3kCloud en Apache Tomcat](https://youtu.be/LbP61G9j_w0)
