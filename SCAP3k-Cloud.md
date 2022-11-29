@@ -13,3 +13,8 @@ la presente Wiki tiene como objetivo mostrar las generalidades del aplicativo SC
 * Variable para control de webservice de autenticación externa SAI
 
 ![image](https://user-images.githubusercontent.com/50025240/204543747-8915ef23-270c-46ab-b48b-c7d7a6ee7cb1.png)
+
+* Variable para control de inactividad en plataforma SCAP3k Cloud
+
+![image](https://user-images.githubusercontent.com/50025240/204545956-ca952013-d99e-4cc2-a839-42fe012016b8.png)
+
