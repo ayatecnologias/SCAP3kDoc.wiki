@@ -9,3 +9,7 @@ la presente Wiki tiene como objetivo mostrar las generalidades del aplicativo SC
 * [Explicación uso plataforma - Parte 1](https://youtu.be/ZgAeskVQo6k)
 
 * [Explicación uso plataforma - parte 2](https://youtu.be/miGFCrxBQpQ)
+
+* Variable para control de webservice de autenticación externa SAI
+
+![image](https://user-images.githubusercontent.com/50025240/204543747-8915ef23-270c-46ab-b48b-c7d7a6ee7cb1.png)
