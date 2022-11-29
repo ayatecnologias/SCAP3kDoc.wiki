@@ -6,4 +6,4 @@ la presente Wiki tiene como objetivo mostrar las generalidades del aplicativo SC
 
 * [Creación certificado SSL (jks) Apache Tomcat](https://youtu.be/kUlb0Nc5ESE)
 
-*[Explicación uso plataforma - Parte 1](https://youtu.be/ZgAeskVQo6k)
+* [Explicación uso plataforma - Parte 1](https://youtu.be/ZgAeskVQo6k)
