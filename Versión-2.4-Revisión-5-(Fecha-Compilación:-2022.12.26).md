@@ -2,6 +2,6 @@
 
 ### En esta compilación del SCAP3k se agregan los siguientes cambios.
 
-* Error en el cargue de licencia para nuevos clientes
+* Corrección a error en el cargue de licencia para nuevos clientes
 
 * Mejora en el inicio de sesión para evitar errores al presionar múltiples veces el botón de inicio de sesión
