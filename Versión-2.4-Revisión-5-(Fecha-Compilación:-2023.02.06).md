@@ -5,4 +5,4 @@
 
 * Si el turno del día sábado es el #E (turno de horas extras) no se debe calcular descuento, mientras que los demás turnos normales de 8 y 9.5 horas si se debe reportar.
 
-* Se debe también reportar la marcación real de entrada y salida en el informe.
+* Se reportan las marcaciones reales de entrada y salida en el informe.
