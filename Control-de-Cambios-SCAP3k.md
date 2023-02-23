@@ -1,6 +1,6 @@
 ## Versión 2.4 Revisión 5 - compilación: 2023/02/20
 
-# Descripción
+### Descripción
 la presente versión contiene los siguientes cambios
 
 * Nueva Interfaz de Nómina SIESA Conector
