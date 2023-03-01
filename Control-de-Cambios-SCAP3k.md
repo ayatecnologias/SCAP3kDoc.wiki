@@ -1,3 +1,11 @@
+## Versión 2.4 Revisión 5 - compilación: 2023/02/28
+
+### Descripción
+la presente versión contiene los siguientes cambios
+
+* ajuste a interface Factory de Nomina electronica por error detectado en cliente.
+
+
 ## Versión 2.4 Revisión 5 - compilación: 2023/02/20
 
 ### Descripción
