@@ -1,3 +1,34 @@
+## Versión 23.03 Revisión 2 - compilación: 2023/03/21
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Ajuste en botón de inconsistencias - pantalla de liquidacion
+
+![image](https://user-images.githubusercontent.com/50025240/227156690-33245773-6158-4a25-aba2-28680869708e.png)
+
+se habilita la posibilidad de filtrar la información de inconsistencias a traves de centros de costos
+
+* Inclusión nuevo reporte de Liquidación por Visor y Excel para cliente Allied Aviation Colombia
+
+![image](https://user-images.githubusercontent.com/50025240/227157061-a0573a45-4af3-46d6-a143-5f53ea3503b7.png)
+
+haciendo uso de la variable del sistema "ESPECIAL" con el valor "ALLIED" es posible activar el nuevo reporte de liquidación para el cliente Allied Aviation Colombia
+
+Visor:
+
+![image](https://user-images.githubusercontent.com/50025240/227157547-558adaf7-ff93-48ca-b15f-cdc135e7dfed.png)
+
+Excel:
+
+![image](https://user-images.githubusercontent.com/50025240/227159562-509f4279-4761-46d6-9429-99da1cc9fca3.png)
+
+* Ajuste algoritmo liquidación SAI
+
+se detecta inconsistencia en la liquidación del cliente SAI cuando existen turnos partidos con cambio de día, novedad extra en amanecida y novedad de libre en el dia, esta casuistica es nueva, por lo cual se aplica ajuste en el algoritmo especial de liquidación SAI.
+
+
+
 ## Versión 23.03 Revisión 1 - compilación: 2023/03/03
 
 ### Descripción
