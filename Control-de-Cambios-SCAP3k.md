@@ -1,3 +1,13 @@
+## Versión 23.03 Revisión 2 - compilación: 2023/03/27
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Ajuste en reporte de liquidación para cliente  - ALLIED
+
+se hicieron ajuste en los margenes del reporte, organización del logo y ajuste en totales de las columnas.
+
+
 ## Versión 23.03 Revisión 2 - compilación: 2023/03/21
 
 ### Descripción
