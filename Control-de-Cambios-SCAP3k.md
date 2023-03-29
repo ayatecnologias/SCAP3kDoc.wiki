@@ -4,12 +4,14 @@
 la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
 
 * Ajuste en opciones del menu de reporte - Allied
+
 se agrega opción para visualizar opción de Menu del reporte Allied en pantalla de reporte de liquidación
 
 ![WhatsApp Image 2023-03-29 at 12 44 37](https://user-images.githubusercontent.com/50025240/228644386-a0b8f2b9-843d-4075-8236-7c123d3f6fc1.jpg)
 
 
 * Ajuste en interfaz Nomina Electronica Factory
+
 se hace ajuste en la consulta para exportación de tiempos liquidados, Novedades diarias y novedades por hora
 
 
