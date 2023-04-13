@@ -1,3 +1,11 @@
+## Versión 23.04 Revisión 1 - compilación: 2023/04/12
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Ajuste en la interfaz de nómina Factory NE
+se identifica una inconsistencia con la consulta SQL que genera la información a exportar mediante la interfaz de nómina Factory NE, se aplica la corrección requerida y se hacen las pruebas necesarias para comprobar el correcto funcionamiento. 
+
 ## Versión 23.03 Revisión 3 - compilación: 2023/03/28
 
 ### Descripción
