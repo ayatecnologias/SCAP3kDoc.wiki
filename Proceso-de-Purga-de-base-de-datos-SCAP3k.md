@@ -1,5 +1,5 @@
 ## Proceso
-
+### se hace la claridad que depende las politicas de retención del cliente, inicialmente se sugiere mantener minimo 2 años de historicos, para cualquier efecto el calculo de dias se hace multiplicando 365 x el numero de años a mantener.
 1. hacer copia de respaldo de la base de datos actual.
 2. Una vez salvaguardada la copia se debe proceder con la ejecucción de las siguientes consultas SQL:
 3. delete from tbitacora where fecha <= (current_date - 730);
