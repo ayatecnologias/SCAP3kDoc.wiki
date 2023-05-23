@@ -12,3 +12,5 @@
 10. REINDEX DATABASE <NOMBRE_BASE_DATOS>;
 11. restaurar la copia tomada en el punto 1. y dejar como nombre scap3k_historico_<ANNIO>
 12. comprobar acceso a la base haciando intercambio en la base.
+
+<img width="216" alt="image" src="https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/8d31de4f-526b-4264-a7e5-9cf86d23e35b">
