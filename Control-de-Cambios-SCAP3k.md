@@ -1,3 +1,8 @@
+## Versión 23.06 Revisión 1 - compilación: 2023/06/05
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
 ## Versión 23.04 Revisión 1 - compilación: 2023/04/12
 
 ### Descripción
