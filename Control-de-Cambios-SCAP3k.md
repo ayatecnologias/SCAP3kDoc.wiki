@@ -3,6 +3,17 @@
 ### Descripción
 la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
 
+* Corrección error en planilla de programación manual de turnos al dar click sobre el nombre del colaborador
+* Corrección error al generar el Reporte "Consolidado de horas x Empleado"
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/d63cbf45-8901-40c0-aa8d-cb3a01952768)
+
+* Ajuste en vista de creación de novedades, para evitar errores incorrectos
+* Se agrega filtro de control de selección históricos en Reporte General de Liquidacion (Decimal)
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/7690246b-ee0b-4459-a77b-1f51443b8451)
+
+
 ## Versión 23.04 Revisión 1 - compilación: 2023/04/12
 
 ### Descripción
