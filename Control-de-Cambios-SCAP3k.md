@@ -1,3 +1,12 @@
+## Versión 23.06 Revisión 2 - compilación: 2023/06/07
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Ajuste en ventana de reportes generales (boton de salir corrido de posición)
+* Se incluye filtro de historial en reporte de extracto acumulado de liquidación
+* Corrección en ventanas emergentes del aplicativo las cuales daban la sensación que el aplicativo estaba bloqueado
+
 ## Versión 23.06 Revisión 1 - compilación: 2023/06/05
 
 ### Descripción
