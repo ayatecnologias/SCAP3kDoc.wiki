@@ -1,3 +1,12 @@
+## Versión 23.06 Revisión 3 - compilación: 2023/06/26
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Se agrega nueva interfaz para sistema de nómina ContarERP
+* se realiza ajuste en ventana de creación/edición de archivos de nómina para visualizar nuevo formato CSV, adicional se agrega restricción
+para que se elija un separador de campos cuando el formato de archivo es CSV.
+
 ## Versión 23.06 Revisión 2 - compilación: 2023/06/07
 
 ### Descripción
