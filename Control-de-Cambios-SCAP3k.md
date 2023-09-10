@@ -1,3 +1,12 @@
+## Versión 23.09 Revisión 2 - compilación: 2023/09/11
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Corrección de reportes Decimales para SAI, es decir se ajusta el parametro de inclusión de historial para que se puede visualizar la información de lo colaboradores consultados
+* Script de base de datos para creación de tablas y vistas necesarias para el funcionamiento del conector SCAP3k Push
+
+
 ## Versión 23.06 Revisión 3 - compilación: 2023/06/26
 
 ### Descripción
