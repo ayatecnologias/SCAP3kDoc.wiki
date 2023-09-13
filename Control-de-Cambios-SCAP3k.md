@@ -1,3 +1,10 @@
+## Versión 23.09 Revisión 3 - compilación: 2023/09/13
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Solución a error de sistema detectado en el modulo de liquidación, no se estaba teniendo en cuenta la fecha de ingreso del colaborador al momento de liquidar el periodo, lo cual generaba discrepancia cuando la fecha de ingreso del colaborador era mayor o igual a la fecha de inicio de liquidación y menor o igual a la fecha fin del periodo de liquidación
+
 ## Versión 23.09 Revisión 2 - compilación: 2023/09/11
 
 ### Descripción
