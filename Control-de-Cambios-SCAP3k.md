@@ -1,3 +1,13 @@
+## Versión 24.01 Revisión 1 - compilación: 2024/01/17
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Ajuste en pantallas de creación y edición de novedades extras por reporte hecho por el cliente Hilton Corferias.
+* Ajuste en ventana emergente de la programación manual de turnos, para evitar mostrar fechas fuera el rango de consulta del mes.
+* Ajuste en módulo de corrección masiva de inconsistencias, ya que no se estaba guardando el usuario al momento de corregir desfases
+* Mejora en el módulo de bitacora del sistema, se agrega posibilidad de busqueda por detalle de eventos.
+
 ## Versión 23.09 Revisión 3 - compilación: 2023/09/13
 
 ### Descripción
