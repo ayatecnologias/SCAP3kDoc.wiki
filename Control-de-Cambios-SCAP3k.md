@@ -3,7 +3,7 @@
 ### Descripción
 la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
 
-* Ajuste en pantallas de creación y edición de novedades extras por reporte hecho por el cliente Hilton Corferias.
+* Ajuste en pantallas de creación y edición de novedades extras de acuerdo con el incidente elevado por el cliente Hilton Corferias.
 * Ajuste en ventana emergente de la programación manual de turnos, para evitar mostrar fechas fuera el rango de consulta del mes.
 * Ajuste en módulo de corrección masiva de inconsistencias, ya que no se estaba guardando el usuario al momento de corregir desfases
 * Mejora en el módulo de bitacora del sistema, se agrega posibilidad de busqueda por detalle de eventos.
