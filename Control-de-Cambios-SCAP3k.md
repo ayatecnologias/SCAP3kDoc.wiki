@@ -1,3 +1,11 @@
+## Versión 24.01 Revisión 2 - compilación: 2024/01/19
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Se agrega campo detalles en los formularios de creación de todas las novedades en el SCAP3k (el campo no es obligatorio, por lo cual se puede guardar vacio)
+* Versionado de cambio en campo de tabla usada por el conector Push, se cambio de tipo entero a tipo cadena de caracteres.
+
 ## Versión 24.01 Revisión 1 - compilación: 2024/01/17
 
 ### Descripción
