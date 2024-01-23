@@ -1,3 +1,17 @@
+## Versión 2024.01.19
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3kDMS (Conector push)
+
+* Se detectan nuevos campos en el layout de las BIOPHOTO descargadas de los nuevos relojes ZKTeco, se agrega logica para considerar dichos campos y poder procesar esta información sin que genere excepciones en el proceso
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/617e4ff8-f288-47b4-a544-2f0a8bb111ac)
+
+
+* se agrega logica al botón de "Importar Usuarios SCAP3k" en el conector Push, para que al momento de importar usuarios desde la base del SCAP3k valide si existen cambios sobre usuarios ya existentes en el conector y genere actualización de los mismo.
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/1d690b9d-9490-4b4a-a707-ed481020e693)
+
 ## Versión 2023.12.11
 
 ### Descripción
@@ -12,20 +26,6 @@ la presente versión contiene los siguientes ajustes en la versión del producto
 
 <img width="750" alt="image" src="https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/75978218-1086-4879-8b61-c9f66b47f6d2">
 
-
-## Versión 2024.01.19
-
-### Descripción
-la presente versión contiene los siguientes ajustes en la versión del producto SCAP3kDMS (Conector push)
-
-* Se detectan nuevos campos en el layout de las BIOPHOTO descargadas de los nuevos relojes ZKTeco, se agrega logica para considerar dichos campos y poder procesar esta información sin que genere excepciones en el proceso
-
-![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/617e4ff8-f288-47b4-a544-2f0a8bb111ac)
-
-
-* se agrega logica al botón de "Importar Usuarios SCAP3k" en el conector Push, para que al momento de importar usuarios desde la base del SCAP3k valide si existen cambios sobre usuarios ya existentes en el conector y genere actualización de los mismo.
-
-![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/1d690b9d-9490-4b4a-a707-ed481020e693)
 
 
 
