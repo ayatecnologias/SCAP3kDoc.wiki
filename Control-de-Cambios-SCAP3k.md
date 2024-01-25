@@ -1,3 +1,11 @@
+## Versión 24.01 Revisión 3 - compilación: 2024/01/24
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Corrección en modúlos de generación de novedades en programación manual e inconsistencias, se estaba guarando el campo detalle con valor null, y en el modelo de datos este campo esta definido como "not null", esto generaba una excepción al querer guardar.
+* Se genera correción de bug en la pantalla emergente (al presionar F4) en el modulo de programacion manual de turnos, al moverse entre los dias del mes seleccionado, si se generaba un cambio este se aplicaba al dia seleccionado inicialmente y no en la fecha.
+
 ## Versión 24.01 Revisión 2 - compilación: 2024/01/19
 
 ### Descripción
