@@ -1,3 +1,11 @@
+## Versión 24.01 Revisión 4 - compilación: 2024/01/26
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Liberacion algoritmo "Especial[VT: Domingo Habitual]" a nivel producto, por ser un tema de ley en colombia, el algoritmo puede ser usado por cualquier usuario que tenga instalado la ultima version del SCAP3k
+* Ajuste en tamaño, y tipo de letra en la pantalla de programacion manual de turnos, para brindar una mejor experiencia al usuario final
+
 ## Versión 24.01 Revisión 3 - compilación: 2024/01/24
 
 ### Descripción
