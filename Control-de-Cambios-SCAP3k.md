@@ -3,7 +3,7 @@
 ### Descripción
 la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
 
-* Reporte Personalizado de Novedades Extras Hilton: este reporte fue construido en base al diseño provisto por el Ing. Luis de Hilton corferias, el reporte solo podra ver visualizado por los siguientes clientes:
+* Reporte Personalizado de Novedades Extras Hilton: este reporte fue construido en base al diseño provisto por el Ing. Luis de Hilton corferias, el reporte solo podra ser visualizado por los siguientes clientes:
 
 <img width="164" alt="image" src="https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/122f07bf-95ac-44bf-a043-d1333b30b828">
 
