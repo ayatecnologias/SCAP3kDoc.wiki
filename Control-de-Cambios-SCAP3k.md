@@ -26,7 +26,7 @@ es importante que el proveedor del sistema externo indique la informacion de la 
 
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/bb8f9775-d9e4-49ae-bdcb-bb2801592e5c)
 
-para esta nueva funcionabilidad, se crearon dos variables en el sistema que son importantes para el funcionamiento.
+para esta nueva funcionabilidad, se crearon variables en el sistema que son importantes para el correcto funcionamiento.
 
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/1e4783df-b9c1-4fc2-a1be-6f731cad74a4)
 
