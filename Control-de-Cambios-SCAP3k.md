@@ -1,3 +1,41 @@
+## Versión 24.04 Revisión 1 - compilación: 2024/04/01
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* Reporte Personalizado de Novedades Extras Hilton: este reporte fue construido en base al diseño provisto por el Ing. Luis de Hilton corferias, el reporte solo podra ver visualizado por los siguientes clientes:
+
+<img width="164" alt="image" src="https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/122f07bf-95ac-44bf-a043-d1333b30b828">
+
+a continuacion se muestra el reporte como saldria:
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/a9067117-a823-4203-a4fb-bacb0ccda0c0)
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/042e4cd2-6a24-47ad-a048-0828955fedfd)
+
+
+* Exportación de registros de tiempos a sistema de nómina Heinhson a traves de servicios Web para SAI Talma: esta nueva funcionabilidad permitirá a los usuarios del SCAP3k exportar los tiempos liquidados al sistema de nómina heinhson o cualquier otro sistema externo mediante el envio de dicha información a servicios web disponibilizados del lado del sistema externo
+
+se habilita una nueva opción en el perfil administrador:
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/673e5ec2-fd6b-453b-8ce1-677f3e6e0c08)
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/5e7546ec-d941-4798-af83-d5891fd55d91)
+
+es importante que el proveedor del sistema externo indique la informacion de la URL, usuario y clave para la autenticación en el servicio web, adicional a esto, se debe contar con la URL para el reporte de la información liquidada.
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/bb8f9775-d9e4-49ae-bdcb-bb2801592e5c)
+
+para esta nueva funcionabilidad, se crearon dos variables en el sistema que son importantes para el funcionamiento.
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/1e4783df-b9c1-4fc2-a1be-6f731cad74a4)
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/4b537647-a5bd-4bf1-895c-de385b4bb262)
+
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/7836c241-3328-468f-9b7f-0328afcbfc65)
+
+
+
 ## Versión 24.01 Revisión 4 - compilación: 2024/01/26
 
 ### Descripción
