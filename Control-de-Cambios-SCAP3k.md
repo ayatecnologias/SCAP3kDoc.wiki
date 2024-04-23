@@ -1,3 +1,14 @@
+## Versión 24.04 Revisión 2 - compilación: 2024/04/15
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* ajuste en reporte personalizado Hilton, quedando de acuerdo con la solicitud elevada por el cliente
+
+* se agrega filtro sobre reporte de liquidacion decimal para permitir mostrar el reporte por hoja para cada colaborador
+
+* nuevo algoritmo de liquidación para el cliente SAI - Lasa
+
 ## Versión 24.04 Revisión 1 - compilación: 2024/04/01
 
 ### Descripción
