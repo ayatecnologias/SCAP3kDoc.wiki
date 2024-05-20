@@ -7,7 +7,7 @@ la presente versión contiene los siguientes ajustes en la versión del producto
 
 * nueva inconsistencia para aviso al momento de liquidar horas extras programadas
 
-* Ajuste en liquidación de horas extras con hora fin 00:00
+* Ajuste en liquidación de horas extras con hora fin turno 00:00
 
 * Ajuste para visualización de detalle de novedad en formulario de revisión
 
