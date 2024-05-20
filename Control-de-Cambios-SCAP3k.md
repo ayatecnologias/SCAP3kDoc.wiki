@@ -1,3 +1,18 @@
+## Versión 24.05 Revisión 1 - compilación: 2024/05/15
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3k
+
+* se incluye filtro para mostrar información de activos en reporte de excel para el reporte de extracto acumulado decimal
+
+* nueva inconsistencia para aviso al momento de liquidar horas extras programadas
+
+* Ajuste en liquidación de horas extras con hora fin 00:00
+
+* Ajuste para visualización de detalle de novedad en formulario de revisión
+
+* Cambio de número de contacto ADDSYS en leyenda del aplicativo
+
 ## Versión 24.04 Revisión 2 - compilación: 2024/04/15
 
 ### Descripción
