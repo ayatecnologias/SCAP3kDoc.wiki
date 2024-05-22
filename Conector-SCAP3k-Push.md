@@ -4,11 +4,11 @@ la presente wiki muestra un breve paso a paso para el correcto despliegue del co
 
 ### Pasos de instalación
 
-### Nota: es importante que para esta instalación ya se encuentre actualizada la versión del SCAP3k (23.09 Revisión 2 - Compilación 2023.09.11)
+### Nota: es importante que para esta instalación ya se encuentre actualizada la versión del SCAP3k (24.05 Revisión 1 - Compilación 2024.05.15)
 
 1. descarga de instalador apache tomcat - link aca: [Descarga](https://drive.google.com/file/d/1TVpR1MpBbMmV0dkYsJhUB5lSe3fss_uk/view?usp=sharing)
 
-2. descarga del artefacto (war) del SCAP3k Push - link aca: [Descarga](https://drive.google.com/file/d/1Qn50QWiX2Zp1EYjD4f06SXgNn_8qysrt/view?usp=sharing)
+2. descarga del artefacto (war) del SCAP3k Push - link aca: [Descarga](https://drive.google.com/file/d/1-MgwV4f_X5Lgx73w23I_6KU1IMel7SQQ/view?usp=drive_link)
 
 3. Instalación del apache tomcat, para ellos es pre-requisito que el equipo donde se vaya a instalar contenga el JRE de Java.
 
@@ -29,26 +29,20 @@ este paso es importante porque nos garantiza un correcto funcionamiento del cone
 
 se deberia observa la pagina de inicio de tomcat
 
-7. se debe acceder a la caperta webapps/ROOT en la ruta de instalación de tomcat
+7. se debe acceder a la caperta webapps en la ruta de instalación de tomcat y crear la carpeta iclock
 
-![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/99a7f4ed-d0c2-427a-bec9-db6238883487)
+8. el archivo .war (artefacto) se debe pegar y descomprimir en la carpeta webapps/iclock
 
+![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/64d754c5-f316-4162-add3-723bc10f8e18)
 
-8. se deben borrar todos los archivos contenidos en el carpeta ROOT
+9. debemos buscar y abrir el archivo application.properties en la ruta: Tomcat 9.0\webapps\iclock\WEB-INF\classes
 
-9. el archivo .war (artefacto) se debe pegar y descomprimir en la carpeta ROOT
-
-![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/d0ce73c2-f91a-4080-91d3-67570fa84c65)
-
-
-10. debemos buscar y abrir el archivo application.properties en la ruta: Tomcat 9.0\webapps\ROOT\WEB-INF\classes
-
-11. en este archivo modificamos la conexion a la base de datos y descomentareamos la linea del log
+10. en este archivo modificamos la conexion a la base de datos y descomentareamos la linea del log
 
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/f5d07921-a3e0-495f-9d5d-943415cb4c56)
 
 
-12. guardamos y reiniciamos el tomcat, esperamos unos minutos y podremos ver la página de inicio
+11. guardamos y reiniciamos el tomcat, esperamos unos minutos y podremos ver la página de inicio
 
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/dc7719f4-07f1-48bf-b4ad-58a8b788d336)
 
