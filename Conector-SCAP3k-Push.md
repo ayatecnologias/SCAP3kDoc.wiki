@@ -42,7 +42,7 @@ se deberia observa la pagina de inicio de tomcat
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/f5d07921-a3e0-495f-9d5d-943415cb4c56)
 
 
-11. guardamos y reiniciamos el tomcat, esperamos unos minutos y podremos ver la página de inicio
+11. guardamos y reiniciamos el tomcat, esperamos unos minutos y podremos ver la página de inicio http://localhost:8080/iclock
 
 ![image](https://github.com/ayatecnologias/SCAP3kDoc/assets/50025240/dc7719f4-07f1-48bf-b4ad-58a8b788d336)
 
