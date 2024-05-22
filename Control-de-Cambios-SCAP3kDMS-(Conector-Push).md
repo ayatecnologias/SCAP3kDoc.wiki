@@ -1,3 +1,16 @@
+## Versión 2024.05.15
+
+### Descripción
+la presente versión contiene los siguientes ajustes en la versión del producto SCAP3kDMS (Conector push)
+
+* se actualizan las referencias de varios campos en las clases entidades en el conector para las tablas tempresasnomina y talgoritmojor lo cual generaba error al importar usuarios desde la base del SCAP3k al conector
+
+* se actualiza la tabla de usuarios ya que generaba errores cuando se tenian imagenes de usuarios con resolucion superior a 300x300 pixeles
+
+* cuando se marca como enviado el comando al reloj se deja en blanco el campo msg de la tabla tmsg_reloj ya que al dejar el comando explicito enviado al reloj la base de datos empezaba a crecer de forma desproporcional generando lentitud en el aplicativo
+
+* se cambio contexto de depliegue de la aplicacion de http://localhost:8080/ a http://localhost:8080/iclock
+
 ## Versión 2024.01.19
 
 ### Descripción
