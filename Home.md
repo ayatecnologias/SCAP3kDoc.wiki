@@ -4,4 +4,4 @@ Este espacio fue creado para compartir la documentación de cambios generado en 
 <br/>Email: info@addsys-ti.com / info@aatecnologias.com
 <br/>Sitio Web: [ADDSYS](https://www.addsys-ti.com) / [A&A Tecnologías](https://www.aatecnologias.com)
 
-* * 
+* [Liberación SCAP3k 25.06 Rev1](https://github.com/ayatecnologias/SCAP3kDoc/wiki/SCAP3k-Versi%C3%B3n-25.06-Revisi%C3%B3n-1-(Compilaci%C3%B3n:-2025.06.20))
