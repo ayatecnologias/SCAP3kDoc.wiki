@@ -11,3 +11,6 @@ Esta versión contiene las siguientes mejoras:
 * Conector Pull Zkteco (liberado)
 * Backend API Talma (pendiente)
 * API Integración (pendiente)
+
+## Enlace de liberación de artefactos:
+[Artefactos SCAP3k](https://drive.google.com/drive/folders/1O3UB-wEU4C2JPFsBsb5rHXSKl_mqqbFx?usp=drive_link)
