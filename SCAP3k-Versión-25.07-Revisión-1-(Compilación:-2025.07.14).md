@@ -6,8 +6,8 @@ Esta versión contiene las siguientes mejoras:
 * Nueva funcionabilidad para determinar si una marcación de salida, que es la primera del día, y que no tiene turno de amanecida establecido, se reporte en la liquidación como una salida de amanecida o una salida normal del dia, para ello se creo la variable: ****Reportar_Salida_Sin_Turno_AM**** (si el valor de la variables 0, se reporta la salida como una normal del dia, si el valor es mayor que cero, se evalua si la marcacion supero el medio dia, si no lo supero, se reporta como una salida Am, en caso contrario se reporta como una salida normal)
 
 ## Módulos Afectados por los cambios
-* SCAP3k Autoliquidación (completado)
+* SCAP3k Autoliquidación (liberado)
+* SCAP3k Push (liberado)
+* Conector Pull Zkteco (liberado)
+* Backend API Talma (pendiente)
 * API Integración (pendiente)
-* SCAP3k Push (Pendiente)
-* Backend API Talma (Pendiente)
-* Conector Pull Zkteco (Pendiente)
