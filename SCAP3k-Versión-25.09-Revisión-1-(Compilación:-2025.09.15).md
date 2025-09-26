@@ -20,6 +20,9 @@ Variables nuevas incluidas
 
 **URL_API_INTEGRACION_LIQUIDACION** : variable que controla el apuntamiento al API de Integracion liquidacion
 
+* Muestra de Biophoto sincronizada desde reloj SpeeFace Zkteco en Ventana de Agregar/Editar Empleado en el SCAP3k: esta nueva funcionabilidad permitirá a los clientes del SCAP3k que usen el conector Push de los relojes ZkTeco visualizar en la pantalla de empleados la foto registrada en el reloj mediante el uso de la variable **biophotoEmp**, si el valor de la variable es 1: Si muestra foto sincronizada (si existe), 0: No muestra foto sincronizada (si existe)
 
+<img width="726" height="691" alt="image" src="https://github.com/user-attachments/assets/37be99ca-0999-4921-a373-a4cae6de0f72" />
 
+## Artefactos
 
