@@ -9,10 +9,15 @@
 <img width="786" height="595" alt="image" src="https://github.com/user-attachments/assets/4f8d37e7-5132-455b-90a9-df63ae1a28a0" />
 
 Variables nuevas incluidas
+
 **Liquidacion_Por_Api** : variable que controla si se activa la funcionabilidad de liquidacion desde API de Integracion, 1 - activa liquidacion por api, 0 - liquidacion tradicional
+
 **URL_API_INTEGRACION_LOGIN** : variable que controla el apuntamiento al API de Integracion login
+
 **USERNAME_INTEGRACION_API** : variable que controla el usuario para el API de Integracion
+
 **PASSWORD_INTEGRACION_API** : variable que controla la contraseña para el API de Integracion
+
 **URL_API_INTEGRACION_LIQUIDACION** : variable que controla el apuntamiento al API de Integracion liquidacion
 
 
