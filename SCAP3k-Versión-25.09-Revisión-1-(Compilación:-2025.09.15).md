@@ -1,0 +1,1 @@
+##Ajustes y/o desarrollos liberados con la versión:
