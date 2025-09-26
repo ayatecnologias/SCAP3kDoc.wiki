@@ -24,5 +24,11 @@ Variables nuevas incluidas
 
 <img width="726" height="691" alt="image" src="https://github.com/user-attachments/assets/37be99ca-0999-4921-a373-a4cae6de0f72" />
 
+## Módulos Liberados
+* SCAP3k Desktop
+* SCAP3kAutoliquidacion
+* SCAP3kReporter
+* SCAP3k-Backend (Integracion API Rest)
+
 ## Artefactos
 [Drive Compartido](https://drive.google.com/drive/folders/13AREWUWo1Yg171QSW1SlrXyRBwS1itMj?usp=drive_link)
