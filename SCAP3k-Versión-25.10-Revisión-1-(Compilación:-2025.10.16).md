@@ -14,4 +14,15 @@
 * **Ajuste en modulo de liquidación automatica por caso de LASA:** acorde con reuniones sostenidas con el cliente LASA se implementan controles en el módulo de liquidación automatica del SCAP3k para evaluar el rango de liquidación en curso y de esta manera no afectar liquidaciones ya efectuadas de periodos previos, se implementa la lógica descrita en el diagrama a continuación.
 <img width="1169" height="758" alt="image" src="https://github.com/user-attachments/assets/60bc88aa-2d06-4468-a8dc-301a0ea99ef0" />
 
+## Módulos Liberados
+* SCAP3k Desktop
+* SCAP3kAutoliquidacion
+* SCAP3kReporter
+* SCAP3kCloud **Se migra proyecto a Java 17**
+* SCAP3kPush **Se migra proyecto a Java 17**
+
+## Artefactos
+[Drive compartido](https://drive.google.com/drive/folders/1KADHUISKcv93IkI8hUsFdsJIZavCtAs2?usp=drive_link)
+
+
 
