@@ -7,7 +7,11 @@
 
 * **Validación de fecha de cierre al momento de crear novedades extras SCAP3k Cloud:** se detecto que al momento de crea novedades extras a traves de la plataforma SCAP3kCloud no se estaba cumpliendo el control de cierre de periodo indicado en el aplicativo de escritorio, se aplican los correctivos para que se cumpla esta validación correctamente.
 
-* **Fix error en pantalla de marcaciones revisar:** se detecto un error en la pantalla de revisar marcaciones, el cual se generaba cuando la empresa usaba la funcionabilidad de asignación automatica de turnos, se aplica correctivo sobre la pantalla en cuestión.
+* **Fix error en pantalla de marcaciones/revisar:** se detecto un error en la pantalla de revisar marcaciones, el cual se generaba cuando la empresa usaba la funcionabilidad de asignación automatica de turnos, se aplica correctivo sobre la pantalla en cuestión.
 
 * **Pantalla de programación Manual de turno aceptaba turnos inactivos ingresados manualmente por usuario:** se detecto inconsistencia en la validación de turnos de la pantalla de programación manual, se procede a aplicar ajuste para evitar esta novedad, ahora se valida el estado del turno antes de guardar los turnos programados.
+
+* **Ajuste en modulo de liquidación automatica por caso de LASA:** acorde con reuniones sostenidas con el cliente LASA se implementan controles en el módulo de liquidación automatica del SCAP3k para evaluar el rango de liquidación en curso y de esta manera no afectar liquidaciones ya efectuadas de periodos previos, se implementa la lógica descrita en el diagrama a continuación.
+<img width="1169" height="758" alt="image" src="https://github.com/user-attachments/assets/60bc88aa-2d06-4468-a8dc-301a0ea99ef0" />
+
 
