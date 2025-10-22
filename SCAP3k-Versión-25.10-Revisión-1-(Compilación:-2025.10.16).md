@@ -18,8 +18,8 @@
 * SCAP3k Desktop
 * SCAP3kAutoliquidacion
 * SCAP3kReporter
-* SCAP3kCloud **Se migra proyecto a Java 17**
-* SCAP3kPush **Se migra proyecto a Java 17**
+* SCAP3kCloud **[Se migra proyecto a Java 17 (corre sobre Apache Tomcat 10)]**
+* SCAP3kPush **[Se migra proyecto a Java 17 (corre sobre Apache Tomcat 10)]**
 
 ## Artefactos
 [Drive compartido](https://drive.google.com/drive/folders/1KADHUISKcv93IkI8hUsFdsJIZavCtAs2?usp=drive_link)
