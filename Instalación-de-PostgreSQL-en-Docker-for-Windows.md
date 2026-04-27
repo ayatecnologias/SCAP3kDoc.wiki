@@ -41,6 +41,10 @@ se debe configurar las variables mostradas en la imagen en función de los recur
 
 <img width="480" height="305" alt="image" src="https://github.com/user-attachments/assets/f6083e0c-d17a-462e-8ff6-d9ee193e6658" />
 
+* **Acceso a la base de datos**
+
+para acceder a la base de datos se debe instalar el PGAdmin ubicado en el siguiente [Link](https://drive.google.com/file/d/1k4-AXLN6oAzHfTSk8sV8XunbuKVcIdcn/view?usp=drive_link) y se debe acceder a la base usando el host: localhost, puerto: 5432, username: postgres, password: el asignado al hacer el compose de docker
+
 * **Configuración SCAP3kBackup con Docker**
 
 se debe descargar la carpeta de backup del SCAP3k en el siguiente [Link](https://drive.google.com/file/d/1ctfpbpxFNl7LDx5XSQ2l4T780n2nekoL/view?usp=sharing)
