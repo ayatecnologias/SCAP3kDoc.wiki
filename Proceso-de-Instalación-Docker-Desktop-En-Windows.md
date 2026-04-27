@@ -14,10 +14,11 @@ se debe seguir el paso a paso que indica el instalador de Docker sin mayores con
 
 * **Configuración**
 En la ruta del usuario admin con el que se instala Docker se debe crear un archivo .wlconfig, en este caso la ruta es C:\users\<Usuario>
+
 <img width="421" height="311" alt="image" src="https://github.com/user-attachments/assets/46afa2bf-eba5-4a75-bb0e-517a48cdc482" />
 
 este archivo debe tener la siguiente configuración: <br/>
-
-Datos criticos a modificar
+Datos criticos a modificar<br/>
 <img width="498" height="325" alt="image" src="https://github.com/user-attachments/assets/73f73e99-3e21-4a31-95c8-cb29fb7ff507" />
+<br/>
 **[Archivo .wslconfig ejemplo](https://drive.google.com/file/d/18lCXEAEx3q7Gajs-MDCDD5_bw2Vr3SaC/view?usp=drive_link)**
