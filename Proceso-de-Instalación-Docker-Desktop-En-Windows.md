@@ -19,31 +19,32 @@ En la ruta del usuario admin con el que se instala Docker se debe crear un archi
 este archivo debe tener la siguiente configuración:
 `
 [wsl2]
-# Memoria máxima asignada a WSL2 (Docker corre aquí)
+#Memoria máxima asignada a WSL2 (Docker corre aquí)
 memory=2GB
 
-# Número de procesadores virtuales
+#Número de procesadores virtuales
 processors=2
 
-# Tamaño del archivo de swap
+#Tamaño del archivo de swap
 swap=2GB
 
-# Ubicación del archivo de swap (opcional, por defecto en %TEMP%)
+#Ubicación del archivo de swap (opcional, por defecto en %TEMP%)
 swapFile=C:\\Users\\Tecos\\AppData\\Local\\Temp\\wsl-swap.vhdx
 
-# Deshabilita memoria dinámica (evita que WSL2 consuma RAM agresivamente)
+#Deshabilita memoria dinámica (evita que WSL2 consuma RAM agresivamente)
 pageReporting=false
 
 # Límite del espacio en disco virtual del kernel
 kernelCommandLine=vsyscall=emulate
 
 [experimental]
-# Libera memoria de vuelta al host cuando WSL2 no la necesita
+#Libera memoria de vuelta al host cuando WSL2 no la necesita
 autoMemoryReclaim=gradual
 
-# Mejora el rendimiento de red
+#Mejora el rendimiento de red
 networkingMode=mirrored
 `
+
 
 Datos criticos a modificar
 <img width="498" height="325" alt="image" src="https://github.com/user-attachments/assets/73f73e99-3e21-4a31-95c8-cb29fb7ff507" />
