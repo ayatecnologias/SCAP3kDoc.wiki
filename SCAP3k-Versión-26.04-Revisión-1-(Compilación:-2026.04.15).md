@@ -13,7 +13,7 @@ Se hace liberación de reporte detallado de horas extras para que las mismas pue
 * **⁠⁠Mejora en el manejo de Inconsistencias (ahora se usa fecha y hora para evaluar desfases entrada/salida y turno)**
 Se aplica mejora para evaluación de inconsistencias en el sistema.
 * **Se Incluye JRE8 en Carpeta de SCAP3k**
-para evitar problemas de versión en clientes que tienen varias versiones de java, ahora el ejecutable del SCAP3k tiene incorporada la versión con la que trabaja el SCAP3k para evitar errores con versiones instaladas en el cliente
+Para evitar problemas de versión en clientes que tienen varias versiones de java, ahora el ejecutable del SCAP3k tiene incorporada la versión con la que trabaja el SCAP3k para evitar errores con versiones instaladas en el cliente
 
 ## Recuersos Importantes de la versión:
 * **[Instalación Docker](https://github.com/ayatecnologias/SCAP3kDoc/wiki/Proceso-de-Instalaci%C3%B3n-Docker-Desktop-En-Windows)**
