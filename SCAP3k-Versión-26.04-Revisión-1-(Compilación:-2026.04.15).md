@@ -20,6 +20,8 @@ Para evitar problemas de versión en clientes que tienen varias versiones de jav
 * **JRE17: [Link](https://drive.google.com/file/d/1-sR0PoO3ZXmem9CumtqOJA_F5bq9ks--/view?usp=drive_link)**
 * **Tomcat10: [Link](https://drive.google.com/file/d/1KaVbN-h89eWwhS-0cC5BxJ8JTuVnR7cP/view?usp=drive_link)**
 * **SCAP3k: [Link](https://drive.google.com/drive/folders/1GM8KHdghQUrfP5FkZuGO_2eqlmrKukxU?usp=drive_link)**
+* **ZktecoPull: [Link](https://drive.google.com/file/d/1TVwtwcQcgk4C1G6ya3WrdLzI6EZYsebQ/view?usp=drive_link)**
+* **SCAP3kDMS (Conector Push - Nueva Versión Tomcat10): [Link](https://drive.google.com/file/d/1wJS5ChxaBTByrUb8wP_YcBQ12zsQlXBG/view?usp=drive_link)**
 
 ## Recuersos Importantes de la versión Para Docker:
 * **[Instalación Docker](https://github.com/ayatecnologias/SCAP3kDoc/wiki/Proceso-de-Instalaci%C3%B3n-Docker-Desktop-En-Windows)**
