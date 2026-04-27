@@ -34,3 +34,12 @@ para poder ejecutar docker como servicio de windows se debe abrir la consola de 
 una vez ejecutado estos comando se debe reiniciar el server, posterior al inicio se debe validar en los servicios de windows si el servicio esta ejecutandose.
 
 <img width="379" height="105" alt="image" src="https://github.com/user-attachments/assets/84bb58c1-0791-4431-9351-895ff4ec38cd" />
+
+cuando se inicia el equipo se deben aceptar los terminos de docker
+
+y en la ventana de inicio se debe hacer un "Skip" saltar el inicio de sesión sugerido
+
+<img width="633" height="348" alt="image" src="https://github.com/user-attachments/assets/85589165-ab88-49ed-8cfa-a9f95110934a" />
+
+<img width="663" height="349" alt="image" src="https://github.com/user-attachments/assets/60365e09-f41d-4179-8620-be4a4a753991" />
+
