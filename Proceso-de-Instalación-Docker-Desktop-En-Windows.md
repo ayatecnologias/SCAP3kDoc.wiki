@@ -13,7 +13,7 @@ se debe seguir el paso a paso que indica el instalador de Docker sin mayores con
 
 
 * **Configuración**
-En la ruta del usuario admin con el que se instala Docker se debe crear un archivo .wlconfig, en este caso la ruta es C:\users\<Usuario>
+En la ruta del usuario admin con el que se instala Docker se debe crear un archivo .wlconfig, en este caso la ruta es C:\users\USUARIO
 
 <img width="421" height="311" alt="image" src="https://github.com/user-attachments/assets/46afa2bf-eba5-4a75-bb0e-517a48cdc482" />
 
