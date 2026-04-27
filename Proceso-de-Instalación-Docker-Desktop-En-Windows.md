@@ -9,4 +9,8 @@ se debe seguir el paso a paso que indica el instalador de Docker sin mayores con
 
 <img width="254" height="174" alt="image" src="https://github.com/user-attachments/assets/8044bb19-728a-4a8a-b21f-b62d16bb80e9" />
 
+<img width="260" height="180" alt="image" src="https://github.com/user-attachments/assets/f9fa2ba0-041a-4b28-a05e-8d4409cc9615" />
+
+* **Configuración**
+
 
