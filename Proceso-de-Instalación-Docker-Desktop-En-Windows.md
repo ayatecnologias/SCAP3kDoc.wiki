@@ -18,7 +18,19 @@ En la ruta del usuario admin con el que se instala Docker se debe crear un archi
 <img width="421" height="311" alt="image" src="https://github.com/user-attachments/assets/46afa2bf-eba5-4a75-bb0e-517a48cdc482" />
 
 este archivo debe tener la siguiente configuración: <br/>
-Datos criticos a modificar<br/>
 <img width="498" height="325" alt="image" src="https://github.com/user-attachments/assets/73f73e99-3e21-4a31-95c8-cb29fb7ff507" />
 <br/>
 **[Archivo .wslconfig ejemplo](https://drive.google.com/file/d/18lCXEAEx3q7Gajs-MDCDD5_bw2Vr3SaC/view?usp=drive_link)**
+La cantidad de memoria RAM y número de CPU depende los recursos de Host, se recomienda siempre usar el 40% de los recursos
+
+* **Ejecutar Docker como servicio en Windows**
+
+para poder ejecutar docker como servicio de windows se debe abrir la consola de Powershell como admin y ejecutar los siguientes comandos:<br/>
+**Set-Service -Name "com.docker.service" -StartupType Automatic**<br/>
+**Start-Service -Name "com.docker.service"**<br/>
+
+<img width="342" height="180" alt="image" src="https://github.com/user-attachments/assets/5ff2839c-a3a0-4b14-a87a-43468cd92412" />
+
+una vez ejecutado estos comando se debe reiniciar el server, posterior al inicio se debe validar en los servicios de windows si el servicio esta ejecutandose.
+
+<img width="379" height="105" alt="image" src="https://github.com/user-attachments/assets/84bb58c1-0791-4431-9351-895ff4ec38cd" />
