@@ -1,8 +1,8 @@
 ## Ajustes y/o desarrollos liberados con la versión:
-* ** Ajuste en Log de Auditoria para el aplicativo SCAP3k**
+* *Ajuste en Log de Auditoria para el aplicativo SCAP3k*
 se mejoro la sincronización de eventos de auditoria en el aplicativo para mayor entendimiento de los usuarios finales al consultar el reporte
 
-* ** ⁠Ajusta de conteo semanal para contemplar cambio de dia dominical**
+* *Ajusta de conteo semanal para contemplar cambio de dia dominical*
 
 
 •⁠  ⁠Ajusta de conteo semanal para contemplar cambio de dia dominical
