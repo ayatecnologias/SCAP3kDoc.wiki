@@ -15,6 +15,12 @@ Se aplica mejora para evaluación de inconsistencias en el sistema.
 * **Se Incluye JRE8 en Carpeta de SCAP3k**
 Para evitar problemas de versión en clientes que tienen varias versiones de java, ahora el ejecutable del SCAP3k tiene incorporada la versión con la que trabaja el SCAP3k para evitar errores con versiones instaladas en el cliente
 
+## Artefactos de Instalación tradicional
+* **Postgresql: [Link](https://drive.google.com/file/d/1yuABLBguzMfn5d9FbSY_sM6efY71B57_/view?usp=drive_link)**
+* **JRE17: [Link](https://drive.google.com/file/d/1-sR0PoO3ZXmem9CumtqOJA_F5bq9ks--/view?usp=drive_link)**
+* **Tomcat10: [Link](https://drive.google.com/file/d/1KaVbN-h89eWwhS-0cC5BxJ8JTuVnR7cP/view?usp=drive_link)**
+* **SCAP3k: [Link](https://drive.google.com/drive/folders/1GM8KHdghQUrfP5FkZuGO_2eqlmrKukxU?usp=drive_link)**
+
 ## Recuersos Importantes de la versión:
 * **[Instalación Docker](https://github.com/ayatecnologias/SCAP3kDoc/wiki/Proceso-de-Instalaci%C3%B3n-Docker-Desktop-En-Windows)**
 * **[Postgresql en Docker](https://github.com/ayatecnologias/SCAP3kDoc/wiki/Instalaci%C3%B3n-de-PostgreSQL-en-Docker-for-Windows)**
