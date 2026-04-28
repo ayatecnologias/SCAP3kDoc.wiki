@@ -24,7 +24,7 @@ se debe abrir una consola de CMD ubicado desde la carpeta docker_pg y se debe ej
 * **Configuración Base de Postgresql**
 
 una vez terminado el docker compose se debe validar en la carpeta **data_pg** (C:\data_pg\18\docker) para ubicar los archivos
-**pg_hba.conf** y **postgresql.conf**
+**pg_hba.conf** y **postgresql.conf**, adicional se debe crear el archivo **hostname.conf** el cual debe contener el nombre del servidor
 
 <img width="287" height="303" alt="image" src="https://github.com/user-attachments/assets/20288fc1-2989-4786-b150-9154b51edd96" />
 
@@ -40,6 +40,13 @@ en el **postgresql.conf**
 se debe configurar las variables mostradas en la imagen en función de los recursos asignados al docker
 
 <img width="480" height="305" alt="image" src="https://github.com/user-attachments/assets/f6083e0c-d17a-462e-8ff6-d9ee193e6658" />
+
+en el **hostname.conf**
+
+debe ir el nombre de la maquina host
+
+<img width="979" height="369" alt="image" src="https://github.com/user-attachments/assets/f65acfcc-b889-4f21-a1b0-576b778f84e8" />
+
 
 * **Acceso a la base de datos**
 
