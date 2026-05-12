@@ -7,6 +7,9 @@ Este espacio fue creado para compartir la documentación de cambios generado en 
 ## Versiones SCAP3k 2026
 * [SCAP3k V26.04 Rev1](https://github.com/ayatecnologias/SCAP3kDoc/wiki/SCAP3k-Versi%C3%B3n-26.04-Revisi%C3%B3n-1-(Compilaci%C3%B3n:-2026.04.15)) 
 * [SCAP3k V26.05 Rev1](https://github.com/ayatecnologias/SCAP3kDoc/wiki/SCAP3k-Versi%C3%B3n-26.05-Revisi%C3%B3n-1-(Compilaci%C3%B3n:-2026.05.11))
+* [SCAP3k V26.05 Rev2](https://github.com/ayatecnologias/SCAP3kDoc/wiki/SCAP3k-Versi%C3%B3n-26.05-Revisi%C3%B3n-2-(Compilaci%C3%B3n:-2026.05.12))
+
+
 
 ## Versiones SCAP3k 2025
 * [SCAP3k V25.10 Rev1](https://github.com/ayatecnologias/SCAP3kDoc/wiki/SCAP3k-Versi%C3%B3n-25.10-Revisi%C3%B3n-1-(Compilaci%C3%B3n:-2025.10.16))
